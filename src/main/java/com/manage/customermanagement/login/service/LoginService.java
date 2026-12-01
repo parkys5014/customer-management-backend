@@ -17,9 +17,9 @@ public class LoginService {
     private final JwtUtil jwtUtil;
 
     public LoginResponse login(LoginRequest request) {
-
+        System.out.println(">>>>>>>>>loginCheck>>>>>>>>");
         User user = loginDao.findUser(request.getUserId());
-
+        System.out.println(">>>>>>>>>>>>>>>>>" + user);
         if (user == null) {
             throw new RuntimeException("아이디 또는 비밀번호가 잘못되었습니다.");
         }

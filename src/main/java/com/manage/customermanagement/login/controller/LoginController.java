@@ -13,6 +13,7 @@ public class LoginController {
 
     @PostMapping("/api/loginCheck")
     public LoginResponse login(@RequestBody LoginRequest request) {
+
         return loginService.login(request);
     }
 }
